@@ -1,0 +1,23 @@
+lib/
+├── main.dart
+├── home/
+│   ├── home_page.dart
+│   ├── components/
+│   │   ├── feature_section.dart
+│   │   ├── recent_detections.dart
+│   │   └── detection_card.dart
+│   └── home_content.dart
+├── search/
+│   └── search_page.dart
+├── camera/
+│   └── camera_page.dart
+├── notifications/
+│   └── notifications_page.dart
+├── profile/
+│   └── profile_page.dart
+├── widgets/
+│   ├── custom_bottom_nav.dart
+│   ├── custom_fab.dart
+│   └── feature_card.dart
+└── theme/
+    └── app_theme.dart
